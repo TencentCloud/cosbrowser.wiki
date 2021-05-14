@@ -1,7 +1,4 @@
-COSBrowser 是腾讯云对象存储 COS 推出的可视化界面工具，让您可以使用更简单的交互轻松实现对 COS 资源的查看、传输和管理。目前 COSBrowser 有桌面端和移动端两种，详情可参见：
-
-- [桌面端使用说明](https://cloud.tencent.com/document/product/436/38103)
-- [移动端使用说明](https://cloud.tencent.com/document/product/436/38105)
+COSBrowser 是腾讯云对象存储 COS 推出的可视化界面工具，让您可以使用更简单的交互轻松实现对 COS 资源的查看、传输和管理。目前 COSBrowser 有桌面端、移动端、网页版和 Chrome Uploader 插件。
 
 ## 下载地址
 
@@ -45,6 +42,12 @@ COSBrowser 是腾讯云对象存储 COS 推出的可视化界面工具，让您�
       <td>Web</td>
       <td>Chrome/FireFox/Safari/IE10+等浏览器</td>
       <td><a href="https://cosbrowser.cloud.tencent.com/web">Web</a></td>
+   </tr>
+   <tr>
+      <td>Uploader 插件</td>
+      <td>扩展程序</td>
+      <td>Chrome浏览器</td>
+      <td><a href="https://chrome.google.com/webstore/detail/cosbrowser-uploader/mggpkimgmmdbdbakdkaebhjhgomcmlnd">应用商店</a></td>
    </tr>
 </table>
 
