@@ -37,6 +37,30 @@ COSBrowser 移动端注重对资源的查看及监控，用户可以随时随地
 | Android	| Android 4.4以上 | [Windows](https://cos5.cloud.tencent.com/cosbrowser/cosbrowser-setup-latest.exe) |
 | iOS   | iOS 11以上 | [macOS](https://cos5.cloud.tencent.com/cosbrowser/cosbrowser-latest.dmg) |
 
+## 网页版说明
+
+### 简单介绍
+
+COSBrowser 网页版注重对资源的管理和文件的编辑，用户可以通过 COSBrowser 批量的上传数据和编辑文件。
+
+### 下载地址
+
+| 支持平台 | 系统要求                            | 下载地址                                        |
+| -------- | ----------------------------------- | ----------------------------------------------- |
+| Web      | Chrome/FireFox/Safari/IE10+等浏览器 | [Web](https://cosbrowser.cloud.tencent.com/web) |
+
+## Uploader 插件说明
+
+### 简单介绍
+
+COSBrowser Uploader插件注重对浏览器文件的上传，用户可以将浏览器上的内容直接保存到 COS 存储桶中。
+
+### 下载地址
+
+| 支持平台         | 系统要求      | 下载地址                                                     |
+| ---------------- | ------------- | ------------------------------------------------------------ |
+| WebChrome 浏览器 | Chrome 浏览器 | [应用商店](https://chrome.google.com/webstore/detail/cosbrowser-uploader/mggpkimgmmdbdbakdkaebhjhgomcmlnd)/[离线下载](https://cos5.cloud.tencent.com/cosbrowser/latest-chrome.zip) |
+
 ## 更新日志
 
 - 桌面端更新日志：[changelog](https://github.com/tencentyun/cosbrowser/blob/master/changelog.md)。
