@@ -1,4 +1,4 @@
-# [COSBrowser简介](COSBrowser简介)
+# [COSBrowser简介](Home)
 
 # 桌面端指南
 
